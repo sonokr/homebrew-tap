@@ -1,18 +1,18 @@
 # sonokr Homebrew Tap
 
-[ScreenBar](https://github.com/sonokr/screenbar-releases)などのmacOSアプリを配布するためのHomebrew Tapです。
+[Rim](https://github.com/sonokr/screenbar-releases)などのmacOSアプリを配布するためのHomebrew Tapです。
 
-## ScreenBar
+## Rim
 
 **現在は配布準備中です。インストールできるCaskはまだありません。**
 
 実機確認を終えた未公証の試験版を公開し、Homebrew経由の導入を確認してから、次のコマンドで使える形にする予定です。アドホック署名・未公証であることを明示し、初回起動時にmacOSの確認操作が必要になる場合があることを案内します。
 
 ```sh
-brew install --cask sonokr/tap/screenbar
+brew install --cask sonokr/tap/rim
 ```
 
-アプリのダウンロードと変更内容は[ScreenBar Releases](https://github.com/sonokr/screenbar-releases/releases)で案内します。アプリ本体のソースはこのTapには含めません。
+アプリのダウンロードと変更内容は[Rim Releases](https://github.com/sonokr/screenbar-releases/releases)で案内します。アプリ本体のソースはこのTapには含めません。
 
 ## 定義の更新
 
