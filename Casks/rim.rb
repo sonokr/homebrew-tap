@@ -17,6 +17,8 @@ cask "rim" do
   caveats <<~EOS
     Rim is ad-hoc signed and has not been notarized by Apple.
     macOS may require you to approve its first launch in Privacy & Security.
+    Dismiss the warning with Done, then open Privacy & Security and choose Open Anyway.
+    If Rim is not listed, quit and reopen System Settings to refresh it.
     https://support.apple.com/102445
   EOS
 end

@@ -15,6 +15,8 @@ open /Applications/Rim.app
 
 Rim is ad-hoc signed and not notarized by Apple. macOS may require manual approval on first launch in **System Settings → Privacy & Security**. See [Apple’s guidance](https://support.apple.com/102445). The Cask preserves quarantine and does not change system security settings.
 
+Dismiss the initial warning with **Done** first. If Rim's **Open Anyway** entry is missing, quit and reopen System Settings, then check Privacy & Security again. Choose **Open Anyway** and confirm **Open** if you decide to allow it.
+
 Downloads and release notes are available from [Rim Releases](https://github.com/sonokr/screenbar-releases/releases). This tap does not contain the application's private source code.
 
 ## Maintaining Casks
