@@ -4,12 +4,19 @@ A Homebrew tap for [Rim](https://github.com/sonokr/screenbar-releases) and other
 
 ## Rim
 
-**Rim 0.1.6 is available as an experimental test release.** Requires macOS 26 or later.
+**Rim 0.1.7 is available as an experimental test release.** Requires macOS 26 or later.
 
 Install with:
 
 ```sh
 brew install --cask sonokr/tap/rim
+open /Applications/Rim.app
+```
+
+To upgrade an existing installation, choose **Quit & Restore** in Rim, then run:
+
+```sh
+brew update && brew upgrade --cask sonokr/tap/rim
 open /Applications/Rim.app
 ```
 

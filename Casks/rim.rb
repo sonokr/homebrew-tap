@@ -1,7 +1,7 @@
 # Ad-hoc signed test release; not notarized by Apple.
 cask "rim" do
-  version "0.1.6"
-  sha256 "2dddb16ac00ded8dd92affcda446a3fb981f8f4ab3b916b482cff4ef79480853"
+  version "0.1.7"
+  sha256 "01e743accf896d4b22b01326a76637073e9b325222dd3ce79f17c38e37c61534"
 
   url "https://github.com/sonokr/screenbar-releases/releases/download/v#{version}/Rim-#{version}-universal.zip"
   name "Rim"
