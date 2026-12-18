@@ -1,6 +1,6 @@
 # sonokr Homebrew Tap
 
-A Homebrew tap for [Rim](https://github.com/sonokr/screenbar-releases) and other macOS utilities.
+A Homebrew tap for [Rim](https://github.com/sonokr/rim-releases) and other macOS utilities.
 
 ## Rim
 
@@ -24,7 +24,7 @@ Rim is ad-hoc signed and not notarized by Apple. macOS may require manual approv
 
 Dismiss the initial warning with **Done** first. If Rim's **Open Anyway** entry is missing, quit and reopen System Settings, then check Privacy & Security again. Choose **Open Anyway** and confirm **Open** if you decide to allow it.
 
-Downloads and release notes are available from [Rim Releases](https://github.com/sonokr/screenbar-releases/releases). The application source is available at [sonokr/rim](https://github.com/sonokr/rim) under the [MIT License](https://github.com/sonokr/rim/blob/main/LICENSE).
+Downloads and release notes are available from [Rim Releases](https://github.com/sonokr/rim-releases/releases). The application source is available at [sonokr/rim](https://github.com/sonokr/rim) under the [MIT License](https://github.com/sonokr/rim/blob/main/LICENSE).
 
 ## Maintaining Casks
 
