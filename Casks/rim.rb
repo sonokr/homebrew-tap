@@ -3,16 +3,16 @@ cask "rim" do
   version "0.1.7"
   sha256 "01e743accf896d4b22b01326a76637073e9b325222dd3ce79f17c38e37c61534"
 
-  url "https://github.com/sonokr/screenbar-releases/releases/download/v#{version}/Rim-#{version}-universal.zip"
+  url "https://github.com/sonokr/rim-releases/releases/download/v#{version}/Rim-#{version}-universal.zip"
   name "Rim"
   desc "Control menu bar visibility per display"
-  homepage "https://github.com/sonokr/screenbar-releases"
+  homepage "https://github.com/sonokr/rim-releases"
 
   depends_on macos: :tahoe
 
   app "Rim.app"
 
-  uninstall quit: "local.screenbar.app"
+  uninstall quit: ["io.github.sonokr.rim", "local.screenbar.app"]
 
   caveats <<~EOS
     Rim is ad-hoc signed and has not been notarized by Apple.
