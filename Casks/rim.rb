@@ -12,7 +12,7 @@ cask "rim" do
 
   app "Rim.app"
 
-  uninstall quit: "local.screenbar.app"
+  uninstall quit: ["io.github.sonokr.rim", "local.screenbar.app"]
 
   caveats <<~EOS
     Rim is ad-hoc signed and has not been notarized by Apple.
